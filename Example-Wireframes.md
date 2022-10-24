@@ -20,3 +20,9 @@
 ![](https://user-images.githubusercontent.com/85040622/197649860-38d70682-b7ff-424d-8458-05969f82849a.png)
 
 ## Product Page
+
+### Basic Layout
+![](https://user-images.githubusercontent.com/85040622/197651027-58685424-f655-4c1a-afdf-718aa0888694.png)
+
+### Review Section
+![](https://user-images.githubusercontent.com/85040622/197651791-4fa36537-b2ef-44f3-b0c1-b257ad6370bf.png)
