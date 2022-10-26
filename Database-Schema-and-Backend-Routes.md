@@ -24,3 +24,11 @@ POST /api/auth/login
 
 DELETE /api/auth/
 * Logs out a user
+
+### Products
+GET /api/products/
+* Return all the products and all the images for the products
+
+GET /api/products/:productId
+* Return the product and product image data, as well as the review/image and seller data
+
