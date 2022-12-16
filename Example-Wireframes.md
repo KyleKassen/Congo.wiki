@@ -1,4 +1,5 @@
 # Wireframes
+The wireframes presented below were utilized for the planning phase and may not necessarily reflect the current state of the website.
 
 ## Styling Choices
 
