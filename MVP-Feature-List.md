@@ -1,7 +1,3 @@
-#MVP Feature List
-
-Conga is an eCommerce store where users can buy/sell products.
-
 ## 1.Products
 
 * Users can create and buy products
