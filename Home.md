@@ -51,5 +51,5 @@ This is the Redux store shape used to manage the application's state.
 ### Delete Review
 * I should be able to delete my review if I am the owner of the review.-->
 
-## [Redux Store Shape](https://github.com/KyleKassen/API-project/wiki/Redux-Store-Shape)
+## [Redux Store Shape](https://github.com/KyleKassen/Congo/wiki/Redux-Store-Shape)
 This is the Redux store shape used to manage the application's state.
