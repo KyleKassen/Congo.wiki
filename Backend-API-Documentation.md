@@ -1,4 +1,5 @@
 ## Backend Routes
+The routes presented below were utilized for the planning phase and may not necessarily reflect the current state of the website. Updated routes reflecting current site will be added.
 
 ### Users
 GET /api/users/
