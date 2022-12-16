@@ -2,7 +2,7 @@
 
 ## Styling Choices
 
-* Font Family: Google Fonts 'Roboto', sans-serif
+* Font Family: Amazon Ember, arial, sans-serif
 
 ## Sign-up Page
 
